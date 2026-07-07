@@ -1,0 +1,65 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "agent-ui-reference-system",
+  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/agent-ui-reference-system",
+  "items": [
+    {
+      "name": "agent-ui-system",
+      "type": "registry:item",
+      "title": "Agent UI Reference System",
+      "description": "Agent rules, design process, visual QA, design tokens, prompts, and anti-template scripts.",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "type": "registry:file",
+          "target": "~/AGENTS.md"
+        },
+        {
+          "path": "SKILL.md",
+          "type": "registry:file",
+          "target": "~/SKILL.md"
+        },
+        {
+          "path": "docs/design-process.md",
+          "type": "registry:file",
+          "target": "~/docs/design-process.md"
+        },
+        {
+          "path": "docs/reference-selection.md",
+          "type": "registry:file",
+          "target": "~/docs/reference-selection.md"
+        },
+        {
+          "path": "docs/visual-qa.md",
+          "type": "registry:file",
+          "target": "~/docs/visual-qa.md"
+        },
+        {
+          "path": "design-system/site-archetypes.json",
+          "type": "registry:file",
+          "target": "~/design-system/site-archetypes.json"
+        },
+        {
+          "path": "design-system/tokens.css",
+          "type": "registry:file",
+          "target": "~/design-system/tokens.css"
+        },
+        {
+          "path": "prompts/build-website.md",
+          "type": "registry:file",
+          "target": "~/prompts/build-website.md"
+        },
+        {
+          "path": "scripts/generate_brief.py",
+          "type": "registry:file",
+          "target": "~/scripts/generate_brief.py"
+        },
+        {
+          "path": "scripts/design_audit.py",
+          "type": "registry:file",
+          "target": "~/scripts/design_audit.py"
+        }
+      ]
+    }
+  ]
+}

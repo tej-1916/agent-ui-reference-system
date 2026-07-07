@@ -1,0 +1,137 @@
+{
+  "archetypes": [
+    {
+      "name": "editorial-narrative",
+      "composition": "long-form reading rhythm, asymmetric pull quotes, chapter-like sections",
+      "best_for": [
+        "research products",
+        "founder stories",
+        "mission-driven products"
+      ],
+      "avoid": [
+        "repetitive feature card grids"
+      ]
+    },
+    {
+      "name": "product-demonstration",
+      "composition": "interface or workflow drives the page; supporting text orbits the demonstration",
+      "best_for": [
+        "developer tools",
+        "AI products",
+        "automation"
+      ],
+      "avoid": [
+        "fake browser mockups with no interaction"
+      ]
+    },
+    {
+      "name": "operations-console",
+      "composition": "dense navigation, tables, filters, status layers, task-oriented panels",
+      "best_for": [
+        "admin tools",
+        "internal platforms",
+        "monitoring"
+      ],
+      "avoid": [
+        "marketing-page spacing inside application screens"
+      ]
+    },
+    {
+      "name": "spatial-showcase",
+      "composition": "large visual fields, irregular grid, layered media, deliberate whitespace",
+      "best_for": [
+        "portfolios",
+        "creative tools",
+        "architecture"
+      ],
+      "avoid": [
+        "equal-width cards"
+      ]
+    },
+    {
+      "name": "service-conversion",
+      "composition": "problem framing, process proof, outcomes, qualification, contact",
+      "best_for": [
+        "agencies",
+        "consultancies",
+        "automation services"
+      ],
+      "avoid": [
+        "generic SaaS pricing sections"
+      ]
+    },
+    {
+      "name": "documentation-first",
+      "composition": "search, navigation tree, examples, progressive depth, copyable actions",
+      "best_for": [
+        "APIs",
+        "SDKs",
+        "technical products"
+      ],
+      "avoid": [
+        "oversized marketing hero that delays useful information"
+      ]
+    },
+    {
+      "name": "catalogue-marketplace",
+      "composition": "filtering, comparison, collections, trust and transaction signals",
+      "best_for": [
+        "commerce",
+        "directories",
+        "component libraries"
+      ],
+      "avoid": [
+        "showing a single linear story"
+      ]
+    },
+    {
+      "name": "data-story",
+      "composition": "claims paired with visual evidence, annotations, scrollytelling or staged reveals",
+      "best_for": [
+        "analytics",
+        "reports",
+        "public-interest products"
+      ],
+      "avoid": [
+        "decorative charts with invented data"
+      ]
+    },
+    {
+      "name": "community-network",
+      "composition": "people, activity, relationships, contribution and reputation are primary",
+      "best_for": [
+        "communities",
+        "professional networks",
+        "open source"
+      ],
+      "avoid": [
+        "product-only messaging"
+      ]
+    },
+    {
+      "name": "campaign-event",
+      "composition": "time, place, speakers/content, urgency, registration path",
+      "best_for": [
+        "launches",
+        "events",
+        "challenges"
+      ],
+      "avoid": [
+        "evergreen corporate-site structure"
+      ]
+    }
+  ],
+  "variation_dimensions": [
+    "navigation",
+    "hero",
+    "grid",
+    "density",
+    "typography",
+    "radius",
+    "imagery",
+    "transitions",
+    "cta",
+    "mobile-transformation",
+    "footer"
+  ]
+}

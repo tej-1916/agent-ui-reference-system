@@ -1,0 +1,37 @@
+:root {
+  /* Replace these values from CURRENT-BRIEF.md. They are intentionally neutral. */
+  --font-display: ui-sans-serif, system-ui, sans-serif;
+  --font-body: ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --space-unit: 0.25rem;
+  --content-reading: 46rem;
+  --content-wide: 78rem;
+
+  --radius-control: 0.375rem;
+  --radius-panel: 0.625rem;
+  --radius-feature: 0rem;
+
+  --duration-fast: 120ms;
+  --duration-medium: 220ms;
+  --duration-slow: 420ms;
+
+  --surface: oklch(0.985 0 0);
+  --surface-raised: oklch(1 0 0);
+  --text: oklch(0.18 0 0);
+  --text-muted: oklch(0.48 0 0);
+  --border: oklch(0.87 0 0);
+  --accent: oklch(0.55 0.16 250);
+  --accent-contrast: oklch(0.99 0 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
